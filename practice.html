@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vamsi Pinnika | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: white;
+}
+
+header {
+    background: #0c1d33;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    
+}
+
+.logo {
+    color: #00d9ff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+}
+
+.home h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.home h1 span {
+    color: #00d9ff;
+}
+
+.home h2 {
+    color: #00d9ff;
+    margin-bottom: 20px;
+}
+
+.home p, .about p {
+    color: #c1d1df;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: #00d9ff;
+    color: #071426;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.title {
+    text-align: center;
+    color: #00d9ff;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.education-container, .skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #102640;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #16435c;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+}
+
+.card h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #c1d1df;
+    line-height: 1.7;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    color: #c1d1df;
+}
+
+footer {
+    text-align: center;
+    background: #0c1d33;
+    padding: 22px;
+    color: #aabaca;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .home h1 {
+        font-size: 35px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">VAMSI.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div>
+        <h2>Hello, Welcome to My Portfolio!</h2>
+        <h1>I'm <span>Vamsi Pinnika</span></h1>
+        <h2>First Year B.Tech CSE (AI & ML) Student</h2>
+        <p>
+            I am a passionate computer science student
+            interested in Artificial Intelligence,
+            Machine Learning, Python Programming and
+            Web Development. I love learning new
+            technologies and building creative projects.
+        </p>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="title">About Me</h2>
+    <p>
+        My name is Vamsi Pinnika. I am currently pursuing
+        my first year B.Tech in Computer Science and
+        Engineering (Artificial Intelligence and Machine
+        Learning) at NRI University.
+
+        I completed my schooling at ZPHS High School
+        and my intermediate education at Sri Bhavishya
+        Junior College.
+
+        I am interested in programming, technology,
+        problem solving and developing innovative
+        applications. My goal is to become a skilled
+        technology professional.
+    </p>
+</section>
+
+<section id="education">
+    <h2 class="title">My Education</h2>
+    <div class="education-container">
+
+        <div class="card">
+            <h3>Schooling</h3>
+            <p>ZPHS High School</p>
+            <p>Completed Secondary Education</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate</h3>
+            <p>Sri Bhavishya Junior College</p>
+            <p>Completed Intermediate Education</p>
+        </div>
+
+        <div class="card">
+            <h3>B.Tech</h3>
+            <p>NRI University</p>
+            <p>First Year</p>
+            <p>CSE - Artificial Intelligence & ML</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title">My Skills</h2>
+    <div class="skills-container">
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Learning Python programming and problem solving.</p>
+        </div>
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Creating structured web pages.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Designing attractive and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Exploring AI and Machine Learning concepts.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="title">My Projects</h2>
+    <div class="projects-container">
+
+        <div class="card">
+            <h3>Python Coding Challenge</h3>
+            <p>Practicing Python programs and improving
+            logical thinking through coding challenges.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Building creative websites using HTML and CSS
+            as part of my web development learning journey.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI & ML Learning</h3>
+            <p>Exploring Artificial Intelligence and
+            Machine Learning fundamentals.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="title">Contact Me</h2>
+    <p>Let's connect and learn together!</p>
+    <p>Email: pinnikavamsi81@gmail.com</p>
+    <p>GitHub: https://github.com/pinnikavamsi81</p>
+    <p>LinkedIn: https://www.linkedin.com/in/pinnikavamsi81</p>
+    <a href="mailto:pinnikavamsi81@gmail.com" class="btn">
+        Contact Me
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Vamsi Pinnika | Personal Portfolio</p>
+    <p>Designed with Passion and Creativity</p>
+</footer>
+
+</body>
+</html>
